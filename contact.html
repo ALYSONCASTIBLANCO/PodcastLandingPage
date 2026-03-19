@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header section -->
+    <header>
+        <div><img src="./podcast_logo.png" alt="Podcast logo"></div>
+        <div>
+            <ul>
+                <a href="./about_us.html">
+                    <li>About us</li>
+                </a>
+                <a href="#Podcast">
+                    <li>Podcast</li>
+                </a>
+                <a href="#episodes">
+                    <li>Episodes</li>
+                </a>
+                <a href="#login">
+                    <li>Create Account</li>
+                </a>
+                <a>
+                    <li><img src="./user-circle.svg" alt="Login"></li>
+                </a>
+            </ul>
+        </div>
+    </header>
+    <!-- Main content -->
+    <main>
+        <section id="contact">
+            <!-- Left side: Form container with heading and form elements -->
+            <div class="form-container">
+                <h2>How can we help you?</h2>
+                <form action="" method="post">
+                    <!-- Email input field -->
+                    <input 
+                        type="email" 
+                        name="email" 
+                        id="email" 
+                        placeholder="Email"
+                        required
+                    >
+                    
+                    <!-- Subject/problem description field -->
+                    <input 
+                        type="text" 
+                        name="subject" 
+                        id="subject" 
+                        placeholder="Write your problem"
+                        required
+                    >
+                    
+                    <!-- Checkbox with proper label association -->
+                    <div class="checkbox-container">
+                        <input 
+                            type="checkbox" 
+                            name="technological_problem" 
+                            id="technological_problem"
+                        >
+                        <label for="technological_problem">
+                            Technological problem
+                        </label>
+                    </div>
+                    
+                    <!-- Submit button -->
+                    <input type="submit" value="Send">
+                </form>
+            </div>
+
+            <!-- Right side: Information section -->
+            <div class="info-container">
+                <h3>Please let us know with detail how can we help you.</h3>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

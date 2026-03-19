@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Podcast Page - Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<!--Podcast base: https://app.visily.ai/projects/9d425c79-619d-4f0f-b8c8-fc519fc8d696/boards/2344981?classId=b29d3b61-1fe1-4cd6-8711-51c5449d0c43&assignmentId=e50bc2bf-4f91-410f-94cb-01f413c8700b&submissionId=895b781a-14e9-fcf3-dc79-845acddd1ebd-->
+
+<body>
+    <header>
+        <div><img src="./podcast_logo.png" alt="Podcast logo"></div>
+        <div>
+            <ul>
+                <a href="./about_us.html">
+                    <li>About us</li>
+                </a>
+                <a href="#Podcast">
+                    <li>Podcast</li>
+                </a>
+                <a href="#episodes">
+                    <li>Episodes</li>
+                </a>
+                <a href="#login">
+                    <li>Create Account</li>
+                </a>
+                <a>
+                    <li><img src="./user-circle.svg" alt="Login"></li>
+                </a>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <section id="welcome-2">
+            
+        </section>
+        <section id="welcome">
+            <div>
+                <h1 class="arimo-portfolio">Welcome</h1>
+                <p>Our podcast wil be an space to talk and explain about how education has changed or if it has evolved
+                    in different countries of Latin America</p>
+                <button>Log in</button>
+            </div>
+            <div>
+                <input type="search" name="search" id="search">
+                <img src="./Selection.png" alt="Welcome">
+            </div>
+        </section>
+    </main>
+    <footer></footer>
+    <script>
+    const menuLinks = document.querySelectorAll('ul a');
+
+    menuLinks.forEach(link => {
+        link.addEventListener('click', function () {
+            // Remove 'active' from all links
+            menuLinks.forEach(l => l.classList.remove('active'));
+            // Add 'active' to the clicked one
+            this.classList.add('active');
+        });
+    });
+</script>
+</body>
+
+</html>
